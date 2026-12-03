@@ -1,0 +1,11 @@
+{
+    "version":  "1.1.0",
+    "notes":  "Rilis v1.1.0: Tab Presentasi (PPT/PDF), toggle Bypass Media OBS per lagu, CRUD dropdown Jadwal, paket .wd unlimited streaming, dan Tema Natal hijau-merah dengan pola bunga es \u0026 topi Santa.",
+    "pub_date":  "2026-12-03T06:19:54Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc09TOFI5OEtHeWZDUDRYdTBZY2ZkdCsrL0JmcGxtVVNjajlGZ1NTSTB3RG8vc0Rvdlo2QmV6Kzc2eEoyRnBaMWEzMGhBVDlYUUpNOHVOYlVTdTdoMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4Nzc3CWZpbGU6V29yc2hpcCBEZWNrXzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApmTTNPVm5tOUFvdjJ1RnZBN01UM01HVk8rNTluSVRrbE1YSEJxbnVlR3BsNWRXWUJQcUVveDNJSFVEa1UweE8wbUxqbXE5M2F5OTBwYm5PTis4LzFDUT09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.0/Worship-Deck_1.1.0_x64-setup.exe"
+                                         }
+                  }
+}
