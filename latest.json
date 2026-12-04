@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.1",
-    "notes":  "Rilis v1.1.1: 8 video loop Spesial Natal bawaan (1 Des - 15 Jan), animasi kereta rusa Sinterklas, Gift Card Natal 2026 \u0026 Tahun Baru 2027, countdown s/d 15 Jan, dan perbaikan pratinjau 1-klik Media Bin.",
-    "pub_date":  "2026-12-03T08:08:32Z",
+    "version":  "1.1.2",
+    "notes":  "Rilis v1.1.2: Seleksi multi-item gaya Windows File Explorer (Ctrl/Shift/Ctrl+Shift/Ctrl+A/Delete \u0026 klik kanan massal) di semua daftar, perbaikan batas pencarian lagu hingga 10.000 hasil \u0026 kode lagu KJ 10/KJ10, serta pembukaan link karyanyata.co.id di browser sistem.",
+    "pub_date":  "2026-12-04T06.45.39Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0l3NjBBSnVrc2c0T1dzbWdZdk4yNlozMGE3bXc5NmFXOXo4RU01REhuNStwUURCWk1yRFZVajN2TjM3RUo1WEM0b0tsRWFVV2FzZERsckRMSjBNQWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg1Mjg2CWZpbGU6V29yc2hpcCBEZWNrXzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQpINzNsNENZbTBGK0x1VzRXTHE5eStic2dkRFRhc2JlRWxyQy9rczVOQ0pGTlZUZWhUcU9YUERPUlZFVzM0WVZremNnSlB1b3hVbWNqb2poUWpJMWFEZz09Cg==",
-                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.1/Worship-Deck_1.1.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0N5SFFlVEVyQmkrVlZPWjVyNUxyU3pmUko2MkpwZlhaZUJkcEtuTlFGSTJoWXVieWpCcGJvR2lkdE13YnhFSmVPNWJsUUJkYVlLNG1sQzgvaWphaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY2NzEyCWZpbGU6V29yc2hpcCBEZWNrXzEuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMgpka1B4akM3dnAyMW9aRmcyWi9pVElCYnp3RFdwTmRzcXd4c2pGNXdZK3pIQ00zaGpiUFpzTVpxUDVmTWE2S2h4OHBQSTlUSWRIZHhQNGVjemZ3RkpCdz09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.2/Worship-Deck_1.1.2_x64-setup.exe"
                                          }
                   }
 }
