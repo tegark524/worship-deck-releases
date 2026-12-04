@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.3",
-    "notes":  "Hotfix v1.1.3: Perbaikan krusial crash / force-close (0xc0000409) saat mencari dan menggulir daftar lagu ribuan entri, plus kestabilan scroll tabel tervirtualisasi.",
-    "pub_date":  "2026-12-04T07:10:40Z",
+    "version":  "1.1.4",
+    "notes":  "Rilis v1.1.4: Perbaikan bug loading skeleton tabel lagu yang macet saat menghapus atau mengetik ulang kata kunci pencarian ketika kueri sebelumnya masih berjalan.",
+    "pub_date":  "2026-12-04T07:32:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc05VR2xMNGRJcmpIcnlkMHJJYjhHc1ZXMlRkS3hFNDVXQlJDVUVUZkJsbGcrL1YvYXFwVTVvb3FyNWVCeHpjTXpIQ2o3cGJmM1R5NkRDajB1WGxwOWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY4MjM5CWZpbGU6V29yc2hpcCBEZWNrXzEuMS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMwpGVUtONmc2bmhTZ1N0WDJFLzlUYVM1MmcvaHpEN0lQckRTakJRYVRhZThvVnFDQy9ZU1Zkb3I5Q3hSV2JwMkN4QlhHNGlyTnlXbWZibXBNbUx3eFZCZz09Cg==",
-                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.3/Worship-Deck_1.1.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0UwaTA0d2d5NTBSOG0yekhHbFpaMTJEeGp0bmRySzZ3SFNCSmFjZzBKNTNkZzFSeTZKSldkK1dMNXVNYXQ3dzVhVGV4TWsrdGZMRGNCOEdOYldYOWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NTY2CWZpbGU6V29yc2hpcCBEZWNrXzEuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNApmVm90MkNtQWRMY0ZRZStFNHhtNlM5ZmxDSFFheDI5RVNKWlNoMS9XeDNJY1JJa2x6VlBEditwK1ZlcWMvS1RkelppNERlU1JJSUhmVm5Cb2Y5MHFEZz09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.4/Worship-Deck_1.1.4_x64-setup.exe"
                                          }
                   }
 }
