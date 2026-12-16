@@ -1,7 +1,7 @@
 {
     "version":  "1.1.5",
     "notes":  "Rilis v1.1.5: OBS Control Dock (/dock), drag Schedule live-displacement \u0026 isolasi panah slide, status Black/Clear/Logo universal, parser tag EasyWorship, serta perbaikan keamanan \u0026 stabilitas.",
-    "pub_date":  "2026-12-12T06.29.39Z",
+    "pub_date":  "2026-12-12T06:29:39Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc09EM0xqaUxaVm9iU29WbklvSExDeDJiWG1CWnpUMUQrbWVtdW1wUHFsOVE0NTFsVVRVZ2Vzci9LR0FPeE1reTArT3g5V201dVJhbXRCeU4vNDRZVUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU2OTYxCWZpbGU6V29yc2hpcCBEZWNrXzEuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNQpBK1diaHBOMkZnMFRMVStsS1h6T3kzSWx3VTJPRmlVU1VmWUplZ0Vpd3pxUUdYRm1NaHIzT0hDL1lvTWx3dm1SUDJoVHFiWWtNRFNPek1nRjRjWm5CUT09Cg==",
