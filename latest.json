@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.5",
-    "notes":  "Rilis v1.1.5: OBS Control Dock (/dock), drag Schedule live-displacement \u0026 isolasi panah slide, status Black/Clear/Logo universal, parser tag EasyWorship, serta perbaikan keamanan \u0026 stabilitas.",
-    "pub_date":  "2026-12-12T06:29:39Z",
+    "version":  "1.1.6",
+    "notes":  "Rilis v1.1.6: Hover-to-preview \u0026 sinkronisasi kursor baris lirik di Editor Lagu (mendukung Auto-Split \u0026 soft-wrap) serta perbaikan klasifikasi error auto-updater.",
+    "pub_date":  "2026-12-16T09:44:20Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc09EM0xqaUxaVm9iU29WbklvSExDeDJiWG1CWnpUMUQrbWVtdW1wUHFsOVE0NTFsVVRVZ2Vzci9LR0FPeE1reTArT3g5V201dVJhbXRCeU4vNDRZVUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU2OTYxCWZpbGU6V29yc2hpcCBEZWNrXzEuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNQpBK1diaHBOMkZnMFRMVStsS1h6T3kzSWx3VTJPRmlVU1VmWUplZ0Vpd3pxUUdYRm1NaHIzT0hDL1lvTWx3dm1SUDJoVHFiWWtNRFNPek1nRjRjWm5CUT09Cg==",
-                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.5/Worship-Deck_1.1.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0JxN0NGRHRVNkpmMXI0S2tTVDFrWUJMTHRpWktYSXEyZ3c4bEhqSFN5Z2NocEF5NEVWNHZyYlByQWVqaUVENXdFczFGdUtXQVNPNnRlU25pNDdGRXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE0MjMyCWZpbGU6V29yc2hpcCBEZWNrXzEuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNgp1a2hsUWIxVmxvSjRxdDlXVHVQWU1XeDhvTTJaeVZTOCs1MmZoTEJ6Qys0QytWVkdaY0p4S1EwL00rNkF1YUlKcGZZV3ZpMzE4TzMxcHpQQjdRWElBQT09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.1.6/Worship-Deck_1.1.6_x64-setup.exe"
                                          }
                   }
 }
