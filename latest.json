@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.2",
-    "notes":  "Rilis v1.3.2: Isolasi background 3-layer \u0026 sinkronisasi hapus BG jadwal, perbaikan video stuck di thumbnail (WebView2 autoplay recovery), skala proyektor 4:3 presisi, guard anti-ghost transisi cepat \u0026 auto-wrap teks panjang, efek baru Box Wipe, Char Flip 3D (X \u0026 Kartu Y dengan perspektif 3D sejati), dan Glitch Digital (OBS alpha-safe), perbaikan presisi durasi \u0026 preview animasi 1:1, perbaikan sinkronisasi \u0026 auto-save tema animasi teks default/override, tombol Scan Display live tanpa restart, bulk tag lirik terseleksi, serta penguatan anti-loop auto-updater (NSIS Sleep 1200ms).",
-    "pub_date":  "2026-12-28T16:02:17Z",
+    "version":  "1.3.3",
+    "notes":  "Rilis v1.3.3: Perbaikan penguncian koordinat glyph Canvas FX (Light Sweep \u0026 Sinar Volumetrik) agar tidak meleset ke frame awal animasi masuk (seperti Rise Mask), perbaikan spasi/baris untuk animasi per-huruf dan format inline, dukungan penuh Text FX di mode background Per Baris (per-line), serta sinkronisasi replay dan timing gate kombinasi Animasi x FX.",
+    "pub_date":  "2026-12-29T01:40:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0FlYzFNZDhYRmF2NHVjVTdodnpPVW9iYU5wbjdtTCtORS9PWlFVR0g5ekRuSmpKUk81MkRwLy9mZk9nY3pZLzR0Tyt3eWdCR2dIWVlXSkcwQUFvK0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDczNzIyCWZpbGU6V29yc2hpcCBEZWNrXzEuMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMgpTSytsWldYRVZwS1dOOXM0L2k2ZnpPKzNPNjB5YnFqU1dCUXoyU0pXSFViVFpDWW9wWHJ4K3JaYjZscjZFVFNwdERueWphZUFxKzZxaEd3WWNLWTBDUT09Cg==",
-                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.3.2/Worship-Deck_1.3.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0RZc2Fwb0k0WjlHdndFTFpJTDYrOGk1VEFtU0g4NWhkelZ5clBTZlo0SVBRV2QwUlJVbEtOM05XT0tzM0NZKzlBd0FzbGtaaWpRdnhZc21XRHNzVUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4NDQxCWZpbGU6V29yc2hpcCBEZWNrXzEuMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMwpxMitTMW1Gdi9SYkE3SDZ0RHU3aEl1VHhyTzhacjBUZVpuOEdnSFJCRVZSZUdKUGJZdk9GZHVqVUU4aEhWNGlUVWhvWU5MRHlubU1jOVpCR0RDTTRCQT09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.3.3/Worship-Deck_1.3.3_x64-setup.exe"
                                          }
                   }
 }
