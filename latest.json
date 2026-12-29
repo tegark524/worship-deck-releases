@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.3",
-    "notes":  "Rilis v1.3.3: Perbaikan penguncian koordinat glyph Canvas FX (Light Sweep \u0026 Sinar Volumetrik) agar tidak meleset ke frame awal animasi masuk (seperti Rise Mask), perbaikan spasi/baris untuk animasi per-huruf dan format inline, dukungan penuh Text FX di mode background Per Baris (per-line), serta sinkronisasi replay dan timing gate kombinasi Animasi x FX.",
-    "pub_date":  "2026-12-29T01:40:58Z",
+    "version":  "1.3.4",
+    "notes":  "Rilis v1.3.4: Perbaikan penguncian baris Text FX lintas laptop/DPI, optimasi performa besar untuk laptop ringan (hapus hover video fetch, Mode Hemat GPU, dGPU otomatis NVIDIA/AMD, WebView2 anti-throttling, SQLite 16 MB cache, code-splitting route \u0026 PDF.js, shared ResizeObserver SlideCardStage, Cache-Control lokal), self-healing sinkronisasi media Preview Operator \u003c-\u003e Proyektor Utama, dan perbaikan fade keluar Logo ke Alkitab/Media tanpa cut hitam.",
+    "pub_date":  "2026-12-29T12:11:51Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0RZc2Fwb0k0WjlHdndFTFpJTDYrOGk1VEFtU0g4NWhkelZ5clBTZlo0SVBRV2QwUlJVbEtOM05XT0tzM0NZKzlBd0FzbGtaaWpRdnhZc21XRHNzVUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4NDQxCWZpbGU6V29yc2hpcCBEZWNrXzEuMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMwpxMitTMW1Gdi9SYkE3SDZ0RHU3aEl1VHhyTzhacjBUZVpuOEdnSFJCRVZSZUdKUGJZdk9GZHVqVUU4aEhWNGlUVWhvWU5MRHlubU1jOVpCR0RDTTRCQT09Cg==",
-                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.3.3/Worship-Deck_1.3.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmdEYXcwRkhQc0xEbHFVQzFxd3U0eGJUQ2dIM1FFeUxXZTVTaENzemJIRVU2b1p1cHU3TWtwVllSQTlPSUNMM2o0cS81eCt6TncwaFBmVnRqRDhiNlIvMlVOdmhLTGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MjgxCWZpbGU6V29yc2hpcCBEZWNrXzEuMy40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuNApVUUVRRlFaUENuY0lkZjJjZ0FibnRNQU5hYlZJT3FBVXV6K1BjWE9YMkp1YjhQVDdIMm1XaElmSm10SXc0VXQ3aDg3ajlRYnBwRzBLOTU4YzIyOHhCUT09Cg==",
+                                             "url":  "https://github.com/tegark524/worship-deck-releases/releases/download/v1.3.4/Worship-Deck_1.3.4_x64-setup.exe"
                                          }
                   }
 }
